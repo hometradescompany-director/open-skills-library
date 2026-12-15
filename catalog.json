@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "collection": "Open Skills Library",
+  "license": "Apache-2.0",
+  "scope": "basic-tooling",
+  "source": "Public-safe editions derived from Endless Technologies Skills Foundry general procedures",
+  "skills": [
+    {
+      "name": "knowledge-capture",
+      "path": "skills/knowledge-capture/SKILL.md",
+      "release": "public-release",
+      "validation": "structure-only"
+    },
+    {
+      "name": "module-scaffolder",
+      "path": "skills/module-scaffolder/SKILL.md",
+      "release": "public-release",
+      "validation": "structure-only"
+    },
+    {
+      "name": "skill-harvester",
+      "path": "skills/skill-harvester/SKILL.md",
+      "release": "public-release",
+      "validation": "structure-only"
+    }
+  ],
+  "excludes": [
+    "cryptographic implementation",
+    "credentials",
+    "proprietary models",
+    "private architecture",
+    "internal governance",
+    "third-party packages without redistribution review"
+  ]
+}
