@@ -2,7 +2,7 @@
 
 Free, portable, foundational agent procedures from Endless Technologies.
 
-This is the public distribution boundary of Skills Foundry, not a mirror of the private repository or a collection of every installed skill. The initial release contains three independently usable, public-safe editions of general engineering procedures. No runtime, model weights, credentials, cryptographic machinery or private architecture are included.
+This is the public distribution boundary of Skills Foundry, not a mirror of the [Skills Foundry source repository](https://github.com/hometradescompany-director/skills-foundry) or a collection of every installed skill. The initial release contains three independently usable, public-safe editions of general engineering procedures. No runtime, model weights, credentials, cryptographic machinery or private architecture are included.
 
 ## Catalog
 
